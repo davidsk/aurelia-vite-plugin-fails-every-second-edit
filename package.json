@@ -2,6 +2,7 @@
   "name": "aurelia",
   "description": "An Aurelia 2 client application.",
   "version": "0.1.0",
+  "type":"module",
   "repository": {
     "type": "git",
     "url": "???"
@@ -16,7 +17,7 @@
   "devDependencies": {
     "@aurelia/plugin-gulp": "latest",
     "@aurelia/testing": "latest",
-    "@aurelia/vite-plugin": "^2.0.0-beta.7",
+    "@aurelia/vite-plugin": "latest",
     "@types/node": "^18.11.18",
     "@typescript-eslint/eslint-plugin": "^5.60.1",
     "@typescript-eslint/parser": "^5.60.1",

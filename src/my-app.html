@@ -1,5 +1,7 @@
 <import from="./my-component.html"></import>
 
+<button id="countButton" click.trigger="incrementClick" type="button">Click: ${count}</button>
+
 <my-component ref="countButton" count.bind="count"></my-component>
 
 <!--

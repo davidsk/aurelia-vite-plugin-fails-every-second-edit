@@ -1,1 +1,1 @@
-export const incrementValue = 50;
+export const incrementValue = 20;

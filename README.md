@@ -1,7 +1,12 @@
+This project is bootstrapped by [aurelia/new](https://github.com/aurelia/new).
+
 To run this example:
 
-// install all libs
-npm install
+# switch to beta27 directory
+    cd beta27
 
-// run using vite
-npm run vite-dev
+# install all packages
+    pnpm install
+
+## Start dev web server
+    pnpm start

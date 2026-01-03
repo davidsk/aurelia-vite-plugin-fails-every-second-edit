@@ -1,0 +1,14 @@
+<import from="./my-component.html"></import>
+
+<button id="countButton" click.trigger="incrementClick" type="button">Click: ${count}</button>
+
+<my-component ref="countButton" count.bind="count"></my-component>
+
+<!--
+HMR doesn't work at all for this button
+<button id="counter" ref="countButton" type="button">Click is ${count}</button>
+ -->
+
+
+
+
